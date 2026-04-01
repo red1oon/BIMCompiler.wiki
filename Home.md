@@ -1,19 +1,20 @@
 # COMPILER NOT MODELLER
 
-The concept is simple. While others approach BIM as a modeller such as Autodesk or Bonsai, I approach it as a Compiler
+The concept is simple. While others approach BIM as a modeller (Autodesk, Bonsai), I approach it as a **compiler**.
 
-Compilation is done based on original IFCs where its patterns are extracted and reused to construct any project and loaded into Bonsai for further modelling. 
- 
+Compilation is based on original IFCs—patterns are extracted, reused, and compiled into any project, then loaded into Bonsai for further modelling.
+
 ## 1D TO 8D
 
-The project is at alpha stage, core engine working, concept proven, but only ready for beta trial sometime this July.
+Alpha stage. Core engine working, concept proven. Beta trial expected July 2026.
 
-From time to time, I post Youtube demos related to my work https://www.youtube.com/@redhuanoon/videos
+- **Demos**: [YouTube](https://www.youtube.com/@redhuanoon/videos)
+- **Docs**: [red1oon.github.io/BIMCompiler](https://red1oon.github.io/BIMCompiler/)
 
-My detailed project documentation, specifications and roadmap are published at https://red1oon.github.io/BIMCompiler/
+---
 
-> ### Information Is Free, You have to know
-> ### People Are Not, You have to pay,
-> ### Contributors Are Priceless, You have to be.
+*Information is free. You have to know.*  
+*People are not. You have to pay.*  
+*Contributors are priceless. You have to be.*
 
 Peace!
