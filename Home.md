@@ -18,3 +18,6 @@ Alpha stage. Core engine working, concept proven. Beta trial expected July 2026.
 *Contributors are priceless. You have to be.*
 
 Peace!
+red1
+REDHUAN D. OON 
+red1org@gmail.com
